@@ -6,6 +6,31 @@
         <description>Most recent updates to MacVitals</description>
         <language>en</language>
         <item>
+            <title>Version 1.11.0</title>
+            <pubDate>Fri, 18 Dec 2026 15:34:48 +0000</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's New in v1.11.0</h3>
+<h4>Added</h4>
+<ul>
+    <li>Meet the new CPU monitor! Open the CPU tab to see which apps are keeping your Mac busy. Expand an app to find the process doing the work, with CPU and memory usage side by side.</li>
+    <li>Was it a brief spike or has that app been busy for a while? See the last minute of CPU activity for each app and process, then compare current usage with the 30-second and session averages.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+    <li>Keep your place when switching between Memory and CPU. Both tabs remember your selection and keep category totals in view as you scroll.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/tkafka/macvitals-updates/releases/download/v1.11.0/MacVitals-1.11.0.dmg"
+                length="4704377"
+                type="application/octet-stream"
+                sparkle:edSignature="Lsv0xc2pf7gpTuwKf3AYNoKXKZnGXEREDMXy9nQJaEH51csXrf+5iV9Aa6J6KXvQ13TYW7s4lMlkk6taXdwkDA=="
+            />
+        </item>
+        <item>
             <title>Version 1.10.1</title>
             <pubDate>Fri, 18 Dec 2026 00:04:27 +0000</pubDate>
             <sparkle:version>38</sparkle:version>
