@@ -6,6 +6,26 @@
         <description>Most recent updates to MacVitals</description>
         <language>en</language>
         <item>
+            <title>Version 1.10.1</title>
+            <pubDate>Fri, 18 Dec 2026 00:04:27 +0000</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's New in v1.10.1</h3>
+<h4>Changed</h4>
+<ul>
+    <li>A brand-new app icon brings the MacVitals memory chart to your Dock.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/tkafka/macvitals-updates/releases/download/v1.10.1/MacVitals-1.10.1.dmg"
+                length="4504244"
+                type="application/octet-stream"
+                sparkle:edSignature="hFRBwVaODJHofjGUAo19OcE+xO18siZRvMtI9ta/g4K8fslfdhGMfo1ioxrw8rsOrvdVmkIhOdP8OzhHNhJ6BA=="
+            />
+        </item>
+        <item>
             <title>Version 1.10.0</title>
             <pubDate>Thu, 17 Dec 2026 14:26:54 +0000</pubDate>
             <sparkle:version>37</sparkle:version>
