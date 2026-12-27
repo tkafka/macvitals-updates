@@ -6,6 +6,26 @@
         <description>Most recent updates to MacVitals</description>
         <language>en</language>
         <item>
+            <title>Version 1.11.1</title>
+            <pubDate>Sun, 27 Dec 2026 19:13:22 +0000</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's New in v1.11.1</h3>
+<h4>Changed</h4>
+<ul>
+    <li>Visual and reliability improvements</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/tkafka/macvitals-updates/releases/download/v1.11.1/MacVitals-1.11.1.dmg"
+                length="4709167"
+                type="application/octet-stream"
+                sparkle:edSignature="leiOuRLgXi3EJq/6MR3vrE95SCveg1oUcqTjevZ/JxfAROeW5id/6PFgsNV7r7JZz8O9pLDOaBSDon0IG5rODQ=="
+            />
+        </item>
+        <item>
             <title>Version 1.11.0</title>
             <pubDate>Fri, 18 Dec 2026 15:34:48 +0000</pubDate>
             <sparkle:version>39</sparkle:version>
